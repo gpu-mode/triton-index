@@ -33,6 +33,7 @@ Contributions are very, very welcome!
 - [AO](https://github.com/pytorch/ao/tree/main/torchao/prototype) contains kernels for GaLoRe, HQQ and DoRA
 - [torch.compile](https://twitter.com/johnowhitaker/status/1746275479806742664) can codegenerate Triton kernels from PyTorch code
 - [Liger Kernel](https://github.com/linkedin/Liger-Kernel) is a collection of Triton kernels designed specifically for LLM training
+- [zipsr-adamw](https://github.com/a2o-labs/zipsr-adamw) provides Triton v3 kernels for masterless BF16 + 4-bit stochastic-rounded AdamW (NF4 + Dyn4 block-128) across CUDA and AMD ROCm
 
 
 ## Contributing
